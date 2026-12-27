@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="Find your next opportunity with curated internships from growing teams.">
+  <title>Internship Board — Find your next opportunity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Internship Board home">
+      <span class="brand-mark" aria-hidden="true">i</span>
+      <span>intern<span class="brand-accent">board</span></span>
+    </a>
+    <a class="header-link" href="#internships">Explore internships <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1 id="hero-title">A little experience.<br><span>A big beginning.</span></h1>
+        <p class="hero-copy">Discover internships that help you learn, build, and make your mark.</p>
+        <a class="hero-cta" href="#internships">Find your internship <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art">
+        <img
+          class="hero-photo"
+          src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+          alt="A team collaborating around a table"
+        >
+        <div class="photo-caption">
+          <span class="photo-caption-icon" aria-hidden="true">✦</span>
+          <span><strong>Ideas start here</strong><br>Find a place to grow</span>
+        </div>
+        <span class="photo-tag">MAKE YOUR NEXT MOVE <span aria-hidden="true">↗</span></span>
+      </div>
+    </section>
+
+    <section class="board-section" id="internships" aria-labelledby="board-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-eyebrow">THE OPPORTUNITY BOARD</p>
+          <h2 id="board-title">Find your fit<span class="heading-period">.</span></h2>
+        </div>
+        <p class="section-note">Fresh opportunities, ready for you.</p>
+      </div>
+
+      <div class="search-panel">
+        <label class="search-box" for="search-input">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          <input id="search-input" type="search" placeholder="Search role, company, or location" autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <p class="filter-label">Browse by interest</p>
+        <div class="category-filters" role="group" aria-label="Filter internships by category">
+          <button class="filter-chip is-active" type="button" data-category="All">All opportunities</button>
+          <button class="filter-chip" type="button" data-category="Web Development">Web Development</button>
+          <button class="filter-chip" type="button" data-category="Python">Python</button>
+          <button class="filter-chip" type="button" data-category="Java">Java</button>
+          <button class="filter-chip" type="button" data-category="UI/UX">UI/UX</button>
+          <button class="filter-chip" type="button" data-category="Data Science">Data Science</button>
+        </div>
+      </div>
+
+      <div class="results-heading">
+        <p id="results-count" aria-live="polite"></p>
+        <span>Sorted by newest</span>
+      </div>
+      <div class="internship-grid" id="internship-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-icon" aria-hidden="true">⌕</span>
+        <h3>No internships found</h3>
+        <p>Try a different search or choose another category.</p>
+        <button class="reset-button" id="reset-filters" type="button">Clear filters</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#" aria-label="Internship Board home">
+      <span class="brand-mark" aria-hidden="true">i</span>
+      <span>intern<span class="brand-accent">board</span></span>
+    </a>
+    <p>Make room for what’s next.</p>
+    <span>© 2025 Internboard</span>
+  </footer>
+
+  <dialog class="apply-dialog" id="apply-dialog" aria-labelledby="dialog-title">
+    <form class="apply-form" id="apply-form">
+      <button class="dialog-close" type="button" aria-label="Close application form">×</button>
+      <p class="eyebrow section-eyebrow">TAKE THE FIRST STEP</p>
+      <h2 id="dialog-title">Apply for this role</h2>
+      <p class="dialog-role" id="dialog-role"></p>
+      <label for="applicant-name">Your name</label>
+      <input id="applicant-name" name="name" type="text" placeholder="e.g. Alex Morgan" required>
+      <label for="applicant-email">Email address</label>
+      <input id="applicant-email" name="email" type="email" placeholder="you@example.com" required>
+      <button class="submit-application" type="submit">Send application <span aria-hidden="true">↗</span></button>
+      <p class="form-message" id="form-message" aria-live="polite"></p>
+    </form>
+  </dialog>
+</body>
+</html>
